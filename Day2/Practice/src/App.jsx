@@ -1,14 +1,27 @@
 import React from 'react'
 import Student from './components/Student.jsx'
+import Addition from './components/Addition.jsx'
 
 const App = () => {
   return (
     <>
-      <Student name="Elina"
-      age={23}
-      course="MCA"
-      college="GITAM" />
+      {/* <Student name="Elina" /> */}
+       
+        {/* <Student
+        name="Elina"
+        age={23}
+        course="MCA"
+        college="GITAM"
+      /> */}
+
+      {/* <Addition first={10}
+      second={20}
+      number={30}
+      /> */}
+
       
+
+
     </>
   )
 }
