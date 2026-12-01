@@ -4,7 +4,11 @@ import Student from './components/Student.jsx'
 const App = () => {
   return (
     <>
-      <Student name="Elina" />
+      <Student name="Elina"
+      age={23}
+      course="MCA"
+      college="GITAM" />
+      
     </>
   )
 }
