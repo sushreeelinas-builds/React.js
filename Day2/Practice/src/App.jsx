@@ -1,6 +1,8 @@
 import React from 'react'
 import Student from './components/Student.jsx'
 import Addition from './components/Addition.jsx'
+import StudentStatus from "./components/StudentStatus";
+
 
 const App = () => {
   return (
@@ -19,7 +21,7 @@ const App = () => {
       number={30}
       /> */}
 
-      
+      <StudentStatus isStudent={true} />
 
 
     </>
