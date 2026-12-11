@@ -12,13 +12,25 @@ const Events = () => {
         document.body.style.backgroundColor = "black";
         document.body.style.color = "white"
     }
+
+    let count = 0;
+        console.log("count value before = ",count)
+
+    let counter = (value) => {
+        count = value;
+        alert("This is new alert "+value)
+        console.log("count value after = ",count)
+
+    }
   return (
     <>
      <h1> Events</h1>
+     <h1>Counter = {count}</h1>
      <button onClick={showAlert}>Click</button>
      <div>
         <button onClick={bg_light}>Change_to_light</button>
         <button onClick={bg_dark}>Change_to_Dark</button>
+        <button onClick={()=>counter(20)}>Count value</button>
      </div>
     </>
   )
